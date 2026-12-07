@@ -1,13 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Site</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
 </head>
 <body>
-  <h1>W.I.P.</h1>
-  <br><br>
-  <p>See you soon!</p>
+  <!-- Settings Overlay -->
+    <div id="settings-overlay">
+        <div class="settings-box">
+
+            <div style="display: flex; align-self: center;">
+                <img src="https://i.redd.it/cex93abb08hg1.gif" style="width: 17.5vi; margin-bottom: 2.5vi; margin-top: 1vi;">
+            </div>
+
+            <!-- Language Flag Buttons -->
+            <div class="setting-group">
+
+                <div class="button-row" role="group" aria-label="Language selector">
+
+                    <button type="button" class="lang-btn selected" data-lang="en" aria-pressed="true">
+                        <span style="font-size: larger; font-weight: bolder;">I speak English! ⇨</span>
+                        <img src="https://assets.streamlinehq.com/image/private/w_512,h_512,ar_1/f_auto/v1/icons/5/flag-united-states-5v09ojt8fqpks7zc7rkv3q.png/flag-united-states-vsu6if5w8wffikmb16t5wb.png" style="height: 5vi;">
+                    </button>
+
+                    <button type="button" class="lang-btn" data-lang="pt" aria-pressed="false">
+                        <img src="https://flagemoji.net/img/flags/brazil-flag.png" style="height: 4vi; border-radius: 14px;">
+                        <span style="font-size: larger; font-weight: bolder;">⇦ Eu falo Português!</span>
+                    </button>
+
+                </div>
+            </div>
+
+            <div style="margin-top: 1vi; margin-bottom: 1vi;"></div>
+
+            <!-- Theme Background-to-Text Preview Buttons -->
+            <div class="setting-group">
+
+                <div class="button-row" role="group" aria-label="Theme selector">
+                    <button type="button" class="theme-btn selected" data-theme="light" aria-pressed="true">
+                        <span class="swatch swatch-light" aria-hidden="true">Aa</span>
+                        <img src="https://media.istockphoto.com/id/1404804958/vector/sun-icon-clipart-vector-in-white-background-image.jpg?s=612x612&w=0&k=20&c=ouM9pu6yZ0T6J143qFZRXgLR8q0-HP20FlMSU1EyBCc=" style="height: 2.8vi; border-radius: 100%;">
+                    </button>
+
+                    <button type="button" class="theme-btn" data-theme="dark" aria-pressed="false">
+                        <span class="swatch swatch-dark" aria-hidden="true">Aa</span>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK-ilQsh4G5Ovvn01rR7fiJp7NNa0Z0vgWk0pk4SvPgg&s" style="height: 2.6vi; border-radius: 100%;">
+                    </button>
+                </div>
+            </div>
+
+            <div style="margin-top: 1vi; margin-bottom: 1vi;"></div>
+            
+            <div style="display: flex; align-self: center;">
+            <button type="button" id="apply-btn">✓</button>
+            </div>
+        </div>
+    </div>
+
+  <!-- Main Site -->
+  <main id="main-site">
+    <h2 data-en="W.I.P." data-pt="W.I.P."></h2>
+    <p data-en="See you even sooner!" data-pt="Te vejo bem daqui a pouco!"></p>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
