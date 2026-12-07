@@ -4,4 +4,5 @@
 <a href="0-Starly-0.github.io">Click here!</a>
 
 Or just... have the raw link.
-0-Starly-0.github.io
+
+<a href="0-Starly-0.github.io">0-Starly-0.github.io</a>
