@@ -4,6 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://googleapis.com">
     <title>Document</title>
 </head>
 <body>
@@ -12,24 +16,21 @@
         <div class="settings-box">
 
             <div style="display: flex; align-self: center;">
-                <img src="https://i.redd.it/cex93abb08hg1.gif" style="width: 17.5vi; margin-bottom: 2.5vi; margin-top: 1vi;">
+                <img src="https://i.redd.it/cex93abb08hg1.gif" style="height: 50%; margin-bottom: 2.5vi; margin-top: 1vi;">
             </div>
 
             <!-- Language Flag Buttons -->
             <div class="setting-group">
-
                 <div class="button-row" role="group" aria-label="Language selector">
-
                     <button type="button" class="lang-btn selected" data-lang="en" aria-pressed="true">
                         <span style="font-size: larger; font-weight: bolder;">I speak English! ⇨</span>
-                        <img src="https://assets.streamlinehq.com/image/private/w_512,h_512,ar_1/f_auto/v1/icons/5/flag-united-states-5v09ojt8fqpks7zc7rkv3q.png/flag-united-states-vsu6if5w8wffikmb16t5wb.png" style="height: 5vi;">
+                        <img src="https://assets.streamlinehq.com/image/private/w_512,h_512,ar_1/f_auto/v1/icons/5/flag-united-states-5v09ojt8fqpks7zc7rkv3q.png/flag-united-states-vsu6if5w8wffikmb16t5wb.png" style="height: 6.8vi;">
                     </button>
 
-                    <button type="button" class="lang-btn" data-lang="pt" aria-pressed="false">
-                        <img src="https://flagemoji.net/img/flags/brazil-flag.png" style="height: 4vi; border-radius: 14px;">
+                    <button type="button" class="lang-btn" data-lang="ptbr" aria-pressed="false">
+                        <img src="https://flagemoji.net/img/flags/brazil-flag.png" style="height: 5vi; border-radius:15%;">
                         <span style="font-size: larger; font-weight: bolder;">⇦ Eu falo Português!</span>
                     </button>
-
                 </div>
             </div>
 
@@ -37,16 +38,15 @@
 
             <!-- Theme Background-to-Text Preview Buttons -->
             <div class="setting-group">
-
                 <div class="button-row" role="group" aria-label="Theme selector">
-                    <button type="button" class="theme-btn selected" data-theme="light" aria-pressed="true">
-                        <span class="swatch swatch-light" aria-hidden="true">Aa</span>
-                        <img src="https://media.istockphoto.com/id/1404804958/vector/sun-icon-clipart-vector-in-white-background-image.jpg?s=612x612&w=0&k=20&c=ouM9pu6yZ0T6J143qFZRXgLR8q0-HP20FlMSU1EyBCc=" style="height: 2.8vi; border-radius: 100%;">
+                    <button type="button" class="theme-btn selected" aria-pressed="true">
+                        <span class="swatch swatch-light" aria-hidden="true" style="height: 38px; width: 76px; font-size: 26px; font-weight: normal;">Aa</span>
+                        <img src="https://media.istockphoto.com/id/1404804958/vector/sun-icon-clipart-vector-in-white-background-image.jpg?s=612x612&w=0&k=20&c=ouM9pu6yZ0T6J143qFZRXgLR8q0-HP20FlMSU1EyBCc=" style="height: 40px; border-radius: 100%;">
                     </button>
 
-                    <button type="button" class="theme-btn" data-theme="dark" aria-pressed="false">
-                        <span class="swatch swatch-dark" aria-hidden="true">Aa</span>
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK-ilQsh4G5Ovvn01rR7fiJp7NNa0Z0vgWk0pk4SvPgg&s" style="height: 2.6vi; border-radius: 100%;">
+                    <button type="button" class="theme-btn" aria-pressed="false">
+                        <span class="swatch swatch-dark" aria-hidden="true" style="height: 38px; width: 76px; font-size: 26px; font-weight: normal;">Aa</span>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK-ilQsh4G5Ovvn01rR7fiJp7NNa0Z0vgWk0pk4SvPgg&s" style="height: 40px; border-radius: 100%;">
                     </button>
                 </div>
             </div>
@@ -54,16 +54,52 @@
             <div style="margin-top: 1vi; margin-bottom: 1vi;"></div>
             
             <div style="display: flex; align-self: center;">
-            <button type="button" id="apply-btn">✓</button>
+                <button type="button" id="apply-btn">✓</button>
             </div>
         </div>
     </div>
 
   <!-- Main Site -->
-  <main id="main-site">
-    <h2 data-en="W.I.P." data-pt="W.I.P."></h2>
-    <p data-en="See you even sooner!" data-pt="Te vejo bem daqui a pouco!"></p>
-  </main>
+    <main id="main-site">
+        <div class="text-card" style="flex-direction: column; margin-top: 2%; text-align: center;">
+            <h1 data-i18n="Heading"></h1> 
+            <p data-i18n="Tagline" style=" margin-top: -1%;"></p>
+        </div>
+
+        <div style="margin: 3rem;"></div>
+
+        <div class="text-card" id="WhoAmICard">
+            <div style="display: flex; flex-direction: column;">
+                <h2 data-i18n="WhoAmIQuestion" style="text-align: center;"></h2>
+                <p data-i18n-long="WhoAmI" style="margin-top: -1%;"></p>
+            </div>
+
+            <img src="https://friconix.com/png/fi-ctluxx-anonymous-user-circle-solid.png" style="width: 10rem;">
+        </div>
+
+        <div style="margin: 5rem;"></div>
+
+        <div class="text-card" style="flex-direction: column; margin-top: 2%; text-align: center;">
+            <h2 data-i18n="AchievementsQuestion" style="text-align: center;"></h2>
+
+            <div class="text-card" id="WhoAmICard">
+                <div style="display: flex; flex-direction: column; margin-top: 1rem;">
+                    <a href="https://github.com/0-Starly-0/EasyKinter" data-i18n="Easykinter" class="ProjectLinks"></a>
+                    <p data-i18n-long="EasykinterDesc" style="margin-top: 2%;"></p>
+                </div>
+
+                <div style="display: flex; flex-direction: column; margin-top: 1rem;">
+                    <a href="https://github.com/0-Starly-0/Face-Hider" data-i18n="FaceHider" class="ProjectLinks"></a>
+                    <p data-i18n-long="FaceHiderDesc" style="margin-top: 2%;"></p>
+                </div>
+
+
+                <div style="display: flex; flex-direction: column; margin-top: 1rem;">
+                    <a href="https://github.com/0-Starly-0/Screen-Refresher-ULTRA" data-i18n="ScreenRefresher" class="ProjectLinks"></a>
+                    <p data-i18n-long="ScreenRefresherDesc" style="margin-top: 2%;"></p>
+                </div>
+        <div>
+    </main>
 
   <script src="script.js"></script>
 </body>
